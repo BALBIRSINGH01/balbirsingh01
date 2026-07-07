@@ -1,6 +1,16 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>🔭 I'm currently working on AI/ML, Data Science, and Cloud Computing projects.<br><br>🤝 I'm looking to collaborate on Open Source, AI, Machine Learning, and Data Analytics projects.<br><br>🆘 I'm looking for help with Cloud Deployment, MLOps, and System Design.<br><br>🌱 I'm currently learning Python, SQL, Data Structures & Algorithms, AWS, and Generative AI.<br><br>💬 Ask me about Python, Data Science, Machine Learning, SQL, Git, GitHub, and Prompt Engineering.<br><br>⚡ Fun fact: I enjoy building real-world AI and IoT projects and continuously learning new technologies.
+# 💫 Hi 👋, I'm Balbir Singh
+**A passionate data analytics || salesforce || cloud engineer**
 
+Email Me 👉 ✉️ **balbirrajput034@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** EDGE AI + IOT PROJECTS
+- 🌱 **I’m currently learning:** Enter your tech here
+- 👯 **I’m looking to collaborate on:** Edge Ai Smart Health Monitorning System Using IOT Devices
+- 🤔 **I’m looking for help with:** EDGE AI + IOT PROJECTS
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** balbirrajput034@gmail.com
+- 😄 **Pronouns:** balbir....
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajput__balbir01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/balbirsingh8492913294) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@balbirsinghncet) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:balbirrajput034@gmail.com) 
